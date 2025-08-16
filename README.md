@@ -8,4 +8,5 @@ Data Engineer focused on building reliable, cost-efficient analytics stacks.
 - ✍️ Writing: ETL patterns, cost optimization, BI modeling
 
 ## Featured Projects
-- **market-data-pipeline** — API → S3 → Snowflake with dbt models, CI, and unit tests  
+- **market-data-pipeline** — API → S3 → Snowflake with dbt models, CI, and unit tests
+  link-https://github.com/Aakash-2103/data-engineer-portfolio/blob/main/README.md
